@@ -36,3 +36,7 @@ This notebook demonstrates:
 ---
 
 ## 📂 Project Structure
+├── main.py                 # Main Python script for executing the project
+├── notebook.ipynb          # Jupyter Notebook for data exploration and analysis
+└── README.md               # Project documentation
+
